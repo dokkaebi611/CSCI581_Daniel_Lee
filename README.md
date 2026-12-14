@@ -28,7 +28,7 @@ Python, NumPy, Pandas, Matplotlib, Scikit-learn, and Jupyter Notebook.
 
 Install the required libraries:
 
-```
+```bash
 pip install numpy pandas matplotlib scikit-learn jupyter
 ```
 
@@ -38,7 +38,9 @@ Game Telemetry & Player Archetype Modeling (AURA) by Pasindu Geevinda, licensed 
 
 https://www.kaggle.com/datasets/pasindugeevinda/game-telemetry-and-player-archetype-modeling-aura
 
-The dataset is included in the `data/Raw_Data/` folder.
+The dataset is included in the repository at:
+
+`data/Raw_Data/telemetry_phase_2.telemetries.csv`
 
 ## How to Run
 
