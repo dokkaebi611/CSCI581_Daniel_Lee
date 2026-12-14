@@ -4,20 +4,6 @@
 
 This project uses game telemetry data to examine how observation time affects playstyle identification and how playstyles change within a session.
 
-## Project Structure
-
-```
-AURA_playstyle_project/
-├── data/
-│   └── Raw_Data/
-│       └── telemetry_phase_2.telemetries.csv
-├── 1_data_and_features.ipynb
-├── 2_playstyles.ipynb
-├── 3_observation_time.ipynb
-├── 4_consistency.ipynb
-└── README.md
-```
-
 ## Notebooks
 
 **1_data_and_features.ipynb**
