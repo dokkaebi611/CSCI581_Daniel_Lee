@@ -1,10 +1,22 @@
 # How Does Observation Time Affect Player Playstyle Identification?
 
-Daniel Lee | CSCI 581 Machine Learning | Fall 2026
-
 ## Overview
 
 This project uses game telemetry data to examine how observation time affects playstyle identification and how playstyles change within a session.
+
+## Project Structure
+
+```
+AURA_playstyle_project/
+├── data/
+│   └── Raw_Data/
+│       └── telemetry_phase_2.telemetries.csv
+├── 1_data_and_features.ipynb
+├── 2_playstyles.ipynb
+├── 3_observation_time.ipynb
+├── 4_consistency.ipynb
+└── README.md
+```
 
 ## Notebooks
 
@@ -18,7 +30,7 @@ Uses PCA to examine behavioral features and converts them into three behavioral 
 
 **3_observation_time.ipynb**
 
-Compares playstyle labels from different observation windows with late-session labels. Tests majority and shuffled baselines, delayed windows, KNN, logistic regression, and different cluster counts.
+Compares playstyle labels from different observation windows with late-session labels. Tests majority and time-shuffled baselines, delayed windows, KNN, logistic regression, and different cluster counts.
 
 **4_consistency.ipynb**
 
@@ -30,27 +42,27 @@ Python, NumPy, Pandas, Matplotlib, Scikit-learn, and Jupyter Notebook.
 
 Install the required libraries:
 
-`pip install numpy pandas matplotlib scikit-learn jupyter`
+```
+pip install numpy pandas matplotlib scikit-learn jupyter
+```
 
 ## Dataset
 
-AURA Game Telemetry & Player Archetype Modeling by Pasindu Geevinda (CC BY-SA 4.0).
+Game Telemetry & Player Archetype Modeling (AURA) by Pasindu Geevinda, licensed under CC BY-SA 4.0.
 
 https://www.kaggle.com/datasets/pasindugeevinda/game-telemetry-and-player-archetype-modeling-aura
 
-Dataset location:
-
-`data/Raw_Data/telemetry_phase_2.telemetries.csv`
+The dataset is included in the `data/Raw_Data/` folder.
 
 ## How to Run
 
 1. Download or clone the repository.
-2. Install the required libraries.
-3. Keep the data folder in the same directory as the notebooks.
-4. Open Jupyter Notebook using `jupyter notebook`.
+2. Open the `AURA_playstyle_project` folder in a terminal.
+3. Install the required libraries.
+4. Start Jupyter Notebook using `jupyter notebook`.
 5. Run all cells in notebooks 1, 2, 3, and 4 in order.
 
-Each notebook uses results from earlier notebooks. The `outputs/`, `tables/`, and `figures/` folders are created automatically during execution.
+Each notebook uses results saved by earlier notebooks. The `outputs/`, `tables/`, and `figures/` folders are created automatically during execution.
 
 ## AI Use
 
