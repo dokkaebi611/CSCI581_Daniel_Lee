@@ -66,4 +66,4 @@ Each notebook uses results saved by earlier notebooks. The `outputs/`, `tables/`
 
 ## AI Use
 
-AI was used to help with selected code implementations, graph formatting, and written explanations. Specific uses are noted in the notebook comments and the project report.
+AI was used for session reconstruction, bootstrap clustering stability, time-shuffled experiments, player-grouped cross-validation, temporal consistency analysis, and graph formatting. These parts are marked in the notebook comments.
